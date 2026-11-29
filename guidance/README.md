@@ -1,13 +1,14 @@
 # EKR Architectural Guidance
 
 **Status: Draft Guidance**  
-**Current working draft: V0.1**
+**Preserved working draft: V0.1**  
+**Development disposition:** No active release target; further development subject to practical needs and evidence.
 
-This directory is the stable public workspace for the development of **EKR Architectural Guidance**.
+This directory preserves the **EKR Architectural Guidance** working draft and its open questions as research and practical analysis material.
 
 The path is intentionally not versioned. The protected `main` branch carries the current public development state, while each **Released Guidance** version is preserved as an immutable snapshot through a version-specific Git tag and GitHub Release.
 
-An initial working draft of **EKR Architectural Guidance V0.1** is now public. It is deliberately incomplete and open to challenge and improvement before a first release.
+An initial working draft of **EKR Architectural Guidance V0.1** is now public. It is deliberately incomplete and remains open to challenge. Its development as a distinct framework is not the active priority; see the [current practical contribution roadmap](../ROADMAP.md).
 
 Nothing in this directory is **Canonical** unless explicitly identified as such. The canonical public definition of EKR remains the archived **Enterprise Knowledge Representation — Working Definition V0.1**:
 
@@ -64,7 +65,7 @@ A permanent `draft` branch and copied per-version Guidance directories are there
 
 Release-targeted work may be grouped in a milestone. A milestone expresses intended scope and progress; it does not itself make material Released Guidance.
 
-## Current development target — V0.1
+## Preserved working draft — V0.1
 
 The current working draft translates stable EKR distinctions into practical architectural questions and initial guidance that can be examined, challenged and refined through evidence and implementation experience.
 
@@ -79,11 +80,11 @@ It currently contains:
 
 It is **not** EKR Architectural Guidance V0.1 released.
 
-## Development path
+## Development and release path, if resumed
 
-The normal development path is:
+If a practical need and evidence justify further Guidance development, the applicable path remains:
 
-**Discussion (optional) → structured Issue → triage → PR where a repository change is needed → Draft Guidance → release review → Released Guidance**
+**Issue → triage → PR where a repository change is needed → Draft Guidance → explicit release review → Released Guidance**
 
 A contribution may start directly as an Issue when prior Discussion is unnecessary, and not every Issue requires a PR.
 

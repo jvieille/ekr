@@ -1,8 +1,8 @@
 # Enterprise Knowledge Representation (EKR)
 
-**Public development workspace for Enterprise Knowledge Representation and EKR Architectural Guidance.**
+**Open research and practical knowledge workspace for Enterprise Knowledge Representation in industrial enterprises.**
 
-This repository supports open discussion, structured proposals, challenges, implementation experience, evidence, examples, reader aids and the governed development of EKR Architectural Guidance.
+This repository supports the practical adoption of governed knowledge representation in industry through open discussion, comparative research, worked cases, implementation experience, methods, evidence and learning resources. It builds on established principles, standards and technologies, including Data Mesh, enterprise knowledge graphs (EKG) and relevant industrial standards where appropriate.
 
 ## Canonical public definition
 
@@ -24,7 +24,7 @@ EKR is not defined by one product, platform, database, ontology, knowledge graph
 Published research develops and challenges the EKR framing without automatically changing canonical EKR positions or conferring Guidance status.
 
 - **Article 1 — _Beyond Data: Why Knowledge Representation Is an Enterprise Architecture Concern_** (2026). DOI: https://doi.org/10.5281/zenodo.22918368
-- **Article 2 — _Distributed Knowledge Representations, Shared Foundation and Semantic Interfaces_**, Version 1.0 (16 November 2026). DOI: https://doi.org/10.5281/zenodo.24284087
+- **Article 2 — _Distributed Knowledge Representations, Shared Foundation and Semantic Interfaces_**, Version 1.1. DOI: https://doi.org/10.5281/zenodo.24492835 (earlier Version 1.0: https://doi.org/10.5281/zenodo.24284087)
 - **FCP-PILOT-01 — _Candidate Foundation Conformance Profile — Investigation V0.4_** (16 November 2026). Experimental, non-normative research note. DOI: https://doi.org/10.5281/zenodo.24284040
 
 Article 2 and FCP-PILOT-01 introduce candidate architectural material for public review. Their publication does not itself revise the Working Definition, create a released FCP, or make their proposals Draft or Released Guidance.
@@ -33,14 +33,16 @@ Article 2 and FCP-PILOT-01 introduce candidate architectural material for public
 
 The repository exists to make EKR development visible, challengeable and evidence-driven while keeping the status and role of every contribution explicit.
 
+The present research direction is to start from industrial needs, reuse existing mechanisms where suitable, evaluate their combinations in practice, and share justified contributions with the relevant communities. EKR-specific specifications are not a predetermined outcome. Documentary convergence does not establish functional equivalence or successful implementation.
+
 It provides routes to:
 
 - ask questions, flag errors, suggest references or propose small clarifications without learning Git;
 - submit structured scientific and practitioner contributions for maintainer review;
 - contribute worked examples and non-canonical reader aids;
 - optionally propose direct file changes through pull requests;
-- develop and review Draft Guidance;
-- publish versioned guidance when it reaches an accepted maturity;
+- compare existing approaches and document practical patterns, cases and experimental results;
+- challenge and reuse the existing Draft Guidance; develop new guidance only when justified by practical needs and evidence;
 - record public decisions that materially affect canonical EKR propositions.
 
 A contribution does **not** become **Released Guidance** or **Canonical** merely by being posted, discussed, accepted for investigation or merged. A maintainer may accept a reviewed change into **Draft Guidance** through the governed pull-request workflow.
@@ -89,7 +91,9 @@ For detailed contribution rules, see [CONTRIBUTING.md](CONTRIBUTING.md). Reposit
 
 The Working Definition V0.1 is published and remains canonical. An initial [EKR Architectural Guidance Working Draft V0.1](guidance/ARCHITECTURAL-GUIDANCE.md) is live in the repository with **Draft Guidance** status and is open to challenge and improvement.
 
-Article 2 and FCP-PILOT-01 now provide new candidate research material for that development cycle. Their transfer into Guidance is tracked through the proposal process rather than assumed from publication.
+Article 2 and FCP-PILOT-01 provide candidate research material for comparison and practical evaluation. Development of a distinct EKR framework is no longer the active research priority; the existing Guidance working draft remains available with its original Draft Guidance status, without an active release target.
+
+The next steps are to consolidate comparative findings, extend the [reference landscape](references/landscape/README.md), develop [industrial cases](examples/README.md), and evaluate existing mechanisms through bounded experiments. Results, limitations, methods and learning resources will be added progressively as reviewed material becomes available.
 
 The near-term sequence is described in [ROADMAP.md](ROADMAP.md).
 
@@ -97,7 +101,7 @@ The protected `main` branch carries the current public development state. Draft/
 
 ## Boundaries
 
-This repository is intentionally neutral and limited in scope. It does not constitute:
+This repository is intentionally neutral and independent of any particular commercial offer, implementation provider or proprietary technology. It welcomes practical contributions without requiring adoption of an EKR-specific framework. It does not constitute:
 
 - a product or commercial offer;
 - a reference implementation;
